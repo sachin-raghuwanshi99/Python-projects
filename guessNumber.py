@@ -28,10 +28,9 @@ while True:
     if user_guess == random_number:
         print("u won")
         break
+    elif user_guess > random_number:
+        print("u were above the number")
     else:
-        if user_guess > random_number:
-            print("u were above the number")
-        else:
-            print("u were below it")
+        print("u were below it")
 
 print("you got it in", guesses, "tries")
