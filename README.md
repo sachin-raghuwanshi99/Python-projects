@@ -7,6 +7,9 @@ A collection of Python mini-projects built to practice programming fundamentals,
 - Number Guessing Game
 - Password Manager
 - Rock Paper Scissors
+- Mad Libs Generator
+- Pig
+- Timed Math Challenges
 
 More projects coming soon!
 
