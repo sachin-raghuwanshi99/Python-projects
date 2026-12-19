@@ -14,6 +14,8 @@ A collection of Python mini-projects built to practice programming fundamentals,
 - **Quiz Game** – Test your knowledge with questions and track your score.
 - **Slot Machine** – A casino-style game featuring random outcomes and virtual balance.
 - **Turtle Racing Game** – A graphical racing game with 2–10 colored turtles, randomized movement, and winner detection.
+- **Alarm Clock** – A Python-based alarm clock that lets users set alarms and receive notifications at scheduled times.
+- **Password Generator** – Generate random, secure passwords using customizable characters and lengths.
 
 ## Tech Stack
 
