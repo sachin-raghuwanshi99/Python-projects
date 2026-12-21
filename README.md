@@ -1,29 +1,47 @@
-# Python Projects 🐍
+# 🐍 Python Projects
 
-A collection of Python mini-projects built to practice programming fundamentals, improve problem-solving skills, and explore new concepts.
+A collection of Python mini-projects developed to strengthen programming fundamentals, explore Python libraries, and improve problem-solving skills through hands-on development.
 
-## Projects
+## 📌 Projects
 
-- **Adventure Game** – A text-based game where players make choices and explore different scenarios.
-- **Number Guessing Game** – Guess a randomly generated number with helpful hints.
-- **Password Manager** – Store and manage passwords using file handling.
-- **Rock Paper Scissors** – Play the classic game against the computer.
-- **Mad Libs Generator** – Create funny stories using user-provided words.
-- **Pig** – A dice game focused on strategy and score management.
-- **Timed Math Challenges** – Solve random math problems against the clock.
-- **Quiz Game** – Test your knowledge with questions and track your score.
-- **Slot Machine** – A casino-style game featuring random outcomes and virtual balance.
-- **Alarm Clock** – A Python-based alarm clock that lets users set alarms and receive notifications at scheduled times.
-- **Password Generator** – Generate random, secure passwords using customizable characters and lengths.
-- **BackUp** - This creates a backup of a folder everyday at a particular time.
+| Project | Description |
+|---|---|
+| **Adventure Game** | A text-based interactive game featuring player choices and multiple scenarios. |
+| **Number Guessing Game** | Guess a randomly generated number using hints and feedback. |
+| **Password Manager** | Store and manage passwords using file handling. |
+| **Rock Paper Scissors** | Play the classic game against the computer. |
+| **Mad Libs Generator** | Generate humorous stories using user-provided words. |
+| **Pig** | A dice-based game involving strategy, risk, and score management. |
+| **Timed Math Challenges** | Solve randomly generated math problems within a time limit. |
+| **Quiz Game** | Answer quiz questions and track your performance. |
+| **Slot Machine** | A casino-style simulation featuring random outcomes and virtual balance management. |
+| **Alarm Clock** | Set alarms and receive notifications at scheduled times. |
+| **Password Generator** | Generate random passwords with customizable lengths and characters. |
+| **Backup Utility** | Automatically create date-wise folder backups at scheduled intervals. |
 
-## Tech Stack
+## 🛠️ Tech Stack
 
-- Python
-- Turtle Graphics
-- Random Module
+**Language**
+- Python 3
 
-## Getting Started
+**Python Standard Libraries**
+- `random` – Random number generation and game logic.
+- `time` – Time-based operations and delays.
+- `datetime` – Date and time management.
+- `os` – File and directory operations.
+- `shutil` – File and folder copying for backup operations.
+- `turtle` – Graphics and visual programming.
+
+**External Libraries**
+- `schedule` – Scheduling recurring tasks and automated operations.
+
+## ⚙️ Getting Started
+
+### Prerequisites
+- Python 3.x installed on your system.
+- pip (Python package installer).
+
+### Installation
 
 1. Clone the repository:
 
@@ -37,14 +55,31 @@ A collection of Python mini-projects built to practice programming fundamentals,
    cd Python-projects
    ```
 
-3. Run any project:
+3. Install the required external dependency:
+
+   ```bash
+   pip install schedule
+   ```
+
+4. Run any project:
 
    ```bash
    python filename.py
    ```
 
-## About
+   Replace `filename.py` with the Python file you want to execute.
 
-This repository is part of my Python learning journey, where I build small projects to strengthen my programming fundamentals and practical coding skills.
+## 🎯 Learning Objectives
 
-⭐ More projects coming soon!
+- Strengthen Python programming fundamentals.
+- Understand functions, loops, conditionals, and data structures.
+- Explore built-in and external Python libraries.
+- Practice file handling and automation.
+- Develop logical thinking and problem-solving skills.
+- Build practical projects through hands-on experience.
+
+## 📈 About
+
+This repository represents my ongoing Python learning journey. Each project introduces new concepts and provides an opportunity to apply theoretical knowledge through practical implementation.
+
+⭐ **More projects coming soon!**
