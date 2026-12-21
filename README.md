@@ -15,6 +15,7 @@ A collection of Python mini-projects built to practice programming fundamentals,
 - **Slot Machine** – A casino-style game featuring random outcomes and virtual balance.
 - **Alarm Clock** – A Python-based alarm clock that lets users set alarms and receive notifications at scheduled times.
 - **Password Generator** – Generate random, secure passwords using customizable characters and lengths.
+- **BackUp** - This creates a backup of a folder everyday at a particular time.
 
 ## Tech Stack
 
